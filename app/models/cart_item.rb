@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 class CartItem
   attr_accessor :product, :quantity
 
